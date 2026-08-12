@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--SettingsFragment-->
+    <string name="app_name">侧边栏</string>
+    <string name="enable_sideline">使用侧边栏</string>
+    <string name="sidebar_label">侧边栏</string>
+    <string name="sidebar_summary">在自由窗口中快速打开应用</string>
+    <string name="sidebar_app_setting_label">固定应用</string>
+</resources>
